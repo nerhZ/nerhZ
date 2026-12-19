@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">James Lymbery - Software Engineer @ SOLARPORT</title>
+  <desc id="banner-desc">Banner with the name James Lymbery, role Software Engineer at SOLARPORT, tagline 'Fast native tools in Rust · Clean web experiences with SvelteKit', and lymbery.dev.</desc>
+  <defs>
+    <clipPath id="banner-clip"><rect x="0.5" y="0.5" width="1279" height="339" rx="18" /></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="1279" height="339" rx="18" fill="#0e0d0c" />
+  <g clip-path="url(#banner-clip)">
+    <circle cx="1180" cy="42" r="168" fill="none" stroke="#2c2a27" opacity="0.55" />
+    <circle cx="1018" cy="307" r="70" fill="none" stroke="#2c2a27" opacity="0.4" />
+    <circle cx="1178" cy="42" r="5" fill="#97dbae" />
+    <circle cx="1018" cy="307" r="4" fill="#e08b63" />
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="339" rx="18" fill="none" stroke="#2c2a27" />
+  <text x="64" y="140" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="86" font-weight="750" letter-spacing="-3.4" fill="#eceae5">James Lymbery</text>
+  <text x="66" y="192" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="650" fill="#e08b63">Software Engineer @ SOLARPORT</text>
+  <text x="66" y="240" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="500" fill="#b0aca3">Fast native tools in Rust <tspan fill="#47433e">·</tspan> Clean web experiences with SvelteKit</text>
+  <circle cx="72" cy="290" r="5" fill="#97dbae" />
+  <text x="90" y="297" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#97dbae">lymbery.dev</text>
+  <g>
+    <rect x="1052" y="86" width="170" height="170" rx="34" fill="#131312" stroke="#2c2a27" />
+    <text x="1137" y="196" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="750" letter-spacing="-2.5" fill="#eceae5">JL</text>
+    <circle cx="1196" cy="112" r="8" fill="#e08b63" />
+    <rect x="1080" y="222" width="38" height="5" rx="2.5" fill="#97dbae" />
+  </g>
+</svg>
